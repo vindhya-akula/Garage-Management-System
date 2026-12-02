@@ -23,8 +23,8 @@ The application was developed using a Salesforce Developer Edition organization 
 
 | | |
 |---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Reports](screenshots/reports.png) |
-| ![Customer details](screenshots/customer-details.png) | ![Data model](screenshots/data-model.png) |
+| ![Dashboard](Screenshots/dashboard.png) | ![Reports](Screenshots/reports.png) |
+| ![Customer details](Screenshots/customer-details.png) | ![Data model](Screenshots/data-model.png) |
 
 ## Salesforce Data Model
 
